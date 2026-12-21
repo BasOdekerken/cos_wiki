@@ -1,12 +1,11 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
-  pageTitleSuffix: ""
+  pageTitle: Curse of Strahd
+  pageTitleSuffix: " · Curse of Strahd"
   enableSPA: true
   enablePopovers: true
-  analytics:
-    provider: plausible
-  locale: en-US
+  analytics: null
+  locale: nl-NL
   baseUrl: BasOdekerken.github.io/cos_wiki
   ignorePatterns:
     - private
@@ -16,30 +15,33 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
+      title: Cinzel Decorative
+      header: Cinzel
+      body: Crimson Pro
       code: IBM Plex Mono
     colors:
+      # Light: old parchment, dried-blood ink
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#727272"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#587971"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#fff23688"
+        light: "#f3ebdd"
+        lightgray: "#dccfb9"
+        gray: "#8a7b68"
+        darkgray: "#3a2f28"
+        dark: "#221915"
+        secondary: "#8b1e1e"
+        tertiary: "#8a6a2f"
+        highlight: rgba(139, 30, 30, 0.07)
+        textHighlight: "#e2b75a66"
+      # Dark: Barovian night, blood red and tarnished gold
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#7f7f7f"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#b3aa0288"
+        light: "#121013"
+        lightgray: "#2a2428"
+        gray: "#7e7279"
+        darkgray: "#cec5c1"
+        dark: "#eee5de"
+        secondary: "#cf4a4a"
+        tertiary: "#c09a5b"
+        highlight: rgba(207, 74, 74, 0.1)
+        textHighlight: "#8a1c1c99"
   links:
     markdownLinkResolution: shortest
   contentIndex:
@@ -102,7 +104,7 @@ plugins:
     enabled: false
     order: 92
   - source: "@quartz-themes/core"
-    enabled: true
+    enabled: false
     options:
       theme: its-theme
       mode: both
@@ -183,7 +185,7 @@ plugins:
       position: beforeBody
       priority: 20
   - source: "@quartz-community/tag-list"
-    enabled: false
+    enabled: true
     layout:
       position: beforeBody
       priority: 30
@@ -221,9 +223,8 @@ plugins:
   - source: "@quartz-community/footer"
     enabled: true
     options:
-      links:
-        GitHub: https://github.com/jackyzha0/quartz
-        Discord Community: https://discord.gg/cRFFHYye7t
+      links: {}
+      message: "<em>De mist sluit zich. Barovia verlaat je niet.</em>"
     layout:
       position: footer
       priority: 50
@@ -250,7 +251,7 @@ plugins:
         - tags
         - aliases
       excludedProperties: []
-      hidePropertiesView: false
+      hidePropertiesView: true
     order: 5
     layout:
       position: beforeBody

@@ -8,31 +8,43 @@ tags:
   - party
 ---
 
-> [!info] At a glance
-> - **Player:** _(your name)_
-> - **Race:** Half-elf (as far as anyone knows)
-> - **Class:** Druid, Circle of Stars
-> - **Height:** ~1.70 m
-> - **Status:** Alive, trapped in Barovia
+> [!infobox] Vix
+> *Afbeelding volgt*
+>
+> | Algemeen | |
+> | --- | --- |
+> | **Speler** | Bas |
+> | **Ras** | *Half-elf* |
+> | **Class** | Druid |
+> | **Subclass** | Circle of Stars |
+> | **Lengte** | ~1,70 m |
+>
+> | Status | |
+> | --- | --- |
+> | **Toestand** | Leeft |
+> | **Locatie** | [[Barovia]] |
+> | **Affiliatie** | De party |
 
-## Appearance
+**Vix** is een bleke, zwijgzame druid van de **Circle of Stars** en lid van de party. Hij heeft geen enkele herinnering aan zijn leven voordat hij de anderen ontmoette, en zijn huid is bedekt met fijne lijnen die oplichten wanneer hij magie gebruikt. Samen met de rest van de groep werd hij de mist van [[Barovia]] in getrokken.
+## Uiterlijk
+Vix ziet eruit als een bleke, ietwat ziekelijke half-elf van ongeveer 1,70 m. Het grootste deel van zijn lichaam houdt hij bedekt onder losse kleding, en zijn armen zijn bijna tot aan de vingertoppen in verband gewikkeld.
 
-Vix looks like a pale, somewhat sickly half-elf. He keeps most of his body covered with loose clothing, and his arms are wrapped in bandages almost to the fingertips.
+Waar zijn huid wel zichtbaar is, lopen er fijne lijnen overheen. Ze lijken op sierlijke tatoeages: dun, precies en weloverwogen. Wanneer hij een spell cast, gaan de lijnen gloeien, en de kleur verandert met de magie die hij gebruikt.
+## Persoonlijkheid
+*Nog in te vullen: hoe gedraagt Vix zich tegenover de party, vreemden en het onbekende?*
+## Achtergrond
+Vix heeft **geen herinneringen** aan de tijd voordat hij de party ontmoette. Hij kent geen geboorteplaats, herinnert zich geen familie en heeft geen verklaring voor de tekens op zijn huid. Wat hij ook was, het is weg, of in elk geval buiten bereik.
+## Krachten en vaardigheden
+Zijn druïdische kracht komt van de sterren, niet van dieren. Anders dan de meeste druids gebruikt Vix **geen Wild Shape**: hij kan niet van gedaante veranderen, en hij lijkt het ook nooit gewild te hebben.
+## Geschiedenis
 
-Where his skin does show, fine lines run across it. They look like delicate tattoos: thin, precise and deliberate. When he casts a spell, the lines glow, and the colour changes with the magic he's using.
+### Voor Barovia
+Vix nam samen met de rest van de party een klus aan in een herberg. Die klus eindigde ermee dat de groep, door teleportatie, een vloek of iets vreemders, de mist van [[Barovia]] in werd getrokken.
+### Death House
+De eerste halte van de party in Barovia was het [[Death House]].
 
-## Personality & background
+## Relaties
 
-Vix has **no memories** from before he met the party. He has no name for a hometown, no family he can recall and no explanation for the markings on his skin. Whatever he was before, it's gone, or at least out of reach.
-
-His druidic power comes from the stars, not from beasts. Unlike most druids, Vix **does not shapeshift**. He can't, and he has never seemed to want to.
-
-## Story so far
-
-- Took a job at a tavern together with the rest of the party.
-- That job ended with the group being pulled, by teleport, curse or something stranger, into the mists of **Barovia**.
-- Their first stop in Barovia was the **Death House**.
-
-## Notes
-
-- Spells and colours: *(fill in as you go, e.g. which spell makes the lines glow which colour)*
+| Personage          | Relatie |
+| ------------------ | ------- |
+| *Nog in te vullen* |         |
