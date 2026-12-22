@@ -1,17 +1,34 @@
-# Quartz v5
+# Curse of Strahd wiki
 
-> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
+Onze aantekeningen voor de Curse of Strahd-campagne, gepubliceerd met [Quartz](https://quartz.jzhao.xyz/).
 
-Quartz is a set of tools that helps you publish your [digital garden](https://jzhao.xyz/posts/networked-thought) and notes as a website for free.
+Site: https://basodekerken.github.io/cos_wiki
 
-🔗 Read the documentation and get started: https://quartz.jzhao.xyz/
+## Waar staat wat
 
-[Join the Discord Community](https://discord.gg/cRFFHYye7t)
+| Map | Inhoud |
+| --- | --- |
+| `content/` | Alle pagina's (open deze map als vault in Obsidian) |
+| `content/Media/` | Afbeeldingen en kaarten |
+| `content/private/` | Eigen aantekeningen; wordt **niet** gepubliceerd en niet in git gezet |
+| `quartz.config.yaml` | Titel, kleuren, lettertypes en plugins |
+| `quartz/styles/custom.scss` | Eigen styling |
 
-## Sponsors
+Op de site staat ook een pagina met voorbeelden van wat er werkt: `content/Wiki/Wat werkt er.md`.
 
-<p align="center">
-  <a href="https://github.com/sponsors/jackyzha0">
-    <img src="https://cdn.jsdelivr.net/gh/jackyzha0/jackyzha0/sponsorkit/sponsors.svg" />
-  </a>
-</p>
+## Lokaal bekijken
+
+```bash
+npm install
+npx quartz build --serve
+```
+
+Daarna draait de site op http://localhost:8080.
+
+## Publiceren
+
+```bash
+npx quartz sync
+```
+
+Bij elke push naar `v5` bouwt GitHub Actions de site en zet hem op GitHub Pages.
