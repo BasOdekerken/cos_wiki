@@ -220,3 +220,47 @@ footer {
     color: var(--secondary);
   }
 }
+
+// --- Custom checklist characters ----------------------------------------
+// `- [?]`, `- [!]`, `- [>]`, `- [/]` get a symbol instead of looking "done"
+li.task-list-item {
+  &[data-task="?"],
+  &[data-task="!"],
+  &[data-task=">"],
+  &[data-task="/"] {
+    text-decoration: none;
+    color: var(--darkgray);
+
+    > input[type="checkbox"] {
+      display: none;
+    }
+
+    &::before {
+      display: inline-block;
+      width: 1.1em;
+      margin-right: 0.35em;
+      text-align: center;
+      font-weight: 700;
+    }
+  }
+
+  &[data-task="?"]::before {
+    content: "?";
+    color: var(--tertiary);
+  }
+
+  &[data-task="!"]::before {
+    content: "!";
+    color: var(--secondary);
+  }
+
+  &[data-task=">"]::before {
+    content: "→";
+    color: var(--gray);
+  }
+
+  &[data-task="/"]::before {
+    content: "◐";
+    color: var(--tertiary);
+  }
+}

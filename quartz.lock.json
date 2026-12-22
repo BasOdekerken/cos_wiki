@@ -8,6 +8,13 @@
       "resolved": "https://registry.npmjs.org/@quartz-community/obsidian-plugin-excalidraw/-/obsidian-plugin-excalidraw-1.2.3.tgz",
       "installedAt": "2026-12-21T14:51:15.411Z"
     },
+    "@quartz-community/obsidian-plugin-ttrpg-tools-maps": {
+      "source": "@quartz-community/obsidian-plugin-ttrpg-tools-maps",
+      "version": "1.0.4",
+      "integrity": "sha512-LFIq59cFTLmwfKU3A5rVOD7qpQ+EuZZsAqjTIaWAfn0yPXabRR2Cq4IWzOVXBG35T+jUAdEYRvJYHDPfXYJqaw==",
+      "resolved": "https://registry.npmjs.org/@quartz-community/obsidian-plugin-ttrpg-tools-maps/-/obsidian-plugin-ttrpg-tools-maps-1.0.4.tgz",
+      "installedAt": "2026-12-22T11:57:15.401Z"
+    },
     "quartz-leaflet-bases-plugin": {
       "source": "github:Requiae/quartz-leaflet-bases-plugin",
       "resolved": "https://github.com/Requiae/quartz-leaflet-bases-plugin.git",
