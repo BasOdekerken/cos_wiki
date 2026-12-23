@@ -19,6 +19,7 @@ In deze wiki houden we alles bij wat we gezien hebben, iedereen die we ontmoet h
 | [Lore](Lore/) | Belangrijke achtergrond info zoals de currency in Barovia |
 | [Organisaties](Organisaties/) | Allianties, huizen, en cults waar characters onder kunnen vallen  |
 | [Characters](Characters/) | Iedereen die we ontmoet hebben, vriend of vijand |
+| &rarr; [NPCs](Characters/NPCs/) | De non-playable characters |
 | &rarr; [Party](Characters/Party/) | De player characters |
 | [Quests](Quests/) | Informatie rondom onze missies |
 | [Sessies](Sessies/) | Korte samenvattingen per sessie |
