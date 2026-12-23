@@ -4,8 +4,7 @@ aliases:
   - VIX
 tags:
   - character
-  - pc
-  - party
+  - character/party
 ---
 
 > [!infobox] Vix
