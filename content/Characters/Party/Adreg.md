@@ -1,16 +1,17 @@
 ---
-title: Character Jip
+title: Adreg
 tags:
+  - draft
   - character
   - character/party
 ---
 
-> [!infobox] {{*Character name*}}
+> [!infobox] Adreg
 > {{*Image*}}
 >
 > | Algemeen | |
 > | --- | --- |
-> | **Speler** | Jip |
+> | **Speler** | Kes |
 > | **Ras** | {{*Ras*}} |
 > | **Class** | {{*Class*}} |
 > | **Subclass** | {{*Subclass*}} |
@@ -21,6 +22,8 @@ tags:
 > | **Toestand** | {{*Toestand*}} |
 > | **Locatie** | {{*Locatie*}} |
 > | **Affiliatie** | {{*Affiliaties*}} |
+
+_**@TODO**: Deze pagina is nog een draft en wordt nog geschreven_
 
 {{*Algemene beschrijving*}}
 

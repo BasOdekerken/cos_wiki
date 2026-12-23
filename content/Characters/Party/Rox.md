@@ -1,11 +1,12 @@
 ---
-title: Character Diederik
+title: Rox
 tags:
+  - draft
   - character
   - character/party
 ---
 
-> [!infobox] {{*Character name*}}
+> [!infobox] Rox Annehazes
 > {{*Image*}}
 >
 > | Algemeen | |
@@ -21,6 +22,8 @@ tags:
 > | **Toestand** | {{*Toestand*}} |
 > | **Locatie** | {{*Locatie*}} |
 > | **Affiliatie** | {{*Affiliaties*}} |
+
+_**@TODO**: Deze pagina is nog een draft en wordt nog geschreven_
 
 {{*Algemene beschrijving*}}
 

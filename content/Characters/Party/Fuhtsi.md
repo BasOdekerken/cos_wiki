@@ -1,16 +1,17 @@
 ---
-title: Character Robin
+title: Fuhtsi
 tags:
+  - draft
   - character
   - character/party
 ---
 
-> [!infobox] {{*Character name*}}
+> [!infobox] Fuhtsi
 > {{*Image*}}
 >
 > | Algemeen | |
 > | --- | --- |
-> | **Speler** | Robin |
+> | **Speler** | Jip |
 > | **Ras** | {{*Ras*}} |
 > | **Class** | {{*Class*}} |
 > | **Subclass** | {{*Subclass*}} |
@@ -21,6 +22,8 @@ tags:
 > | **Toestand** | {{*Toestand*}} |
 > | **Locatie** | {{*Locatie*}} |
 > | **Affiliatie** | {{*Affiliaties*}} |
+
+_**@TODO**: Deze pagina is nog een draft en wordt nog geschreven_
 
 {{*Algemene beschrijving*}}
 
@@ -38,7 +41,6 @@ tags:
 
 ## Geschiedenis
 {{*Geschiedenis*}}
-
 
 ## Relaties
 
