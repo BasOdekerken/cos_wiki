@@ -1,6 +1,4 @@
 ---
-title: Personages
-aliases:
-  - Characters
+title: Characters
 ---
-Deze map bevat alle personages die in de campaign genoemd zijn.
+Deze map bevat alle characters die in de campaign genoemd zijn.

@@ -17,8 +17,8 @@ In deze wiki houden we alles bij wat we gezien hebben, iedereen die we ontmoet h
 | [Inventory](Inventory/) | Speciale items die we in ons bezit hebben |
 | [Locaties](Locaties/) | Plekken die we bezocht hebben zoals belangrijke gebouwen, steden, of regios  |
 | [Lore](Lore/) | Belangrijke achtergrond info zoals de currency in Barovia |
-| [Organisaties](Organisaties/) | Allianties, huizen, en cults waar personages onder kunnen vallen  |
-| [Personages](Characters/) | Iedereen die we ontmoet hebben, vriend of vijand |
+| [Organisaties](Organisaties/) | Allianties, huizen, en cults waar characters onder kunnen vallen  |
+| [Characters](Characters/) | Iedereen die we ontmoet hebben, vriend of vijand |
 | &rarr; [Party](Characters/Party/) | De player characters |
 | [Quests](Quests/) | Informatie rondom onze missies |
 | [Sessies](Sessies/) | Korte samenvattingen per sessie |
