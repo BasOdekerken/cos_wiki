@@ -181,6 +181,11 @@ a.internal.tag-link {
     padding: 0.3rem 0.4rem;
   }
 
+  // An all-empty header row (`| | |`) is hidden, for tables without a section bar
+  thead tr:not(:has(th:not(:empty))) {
+    display: none;
+  }
+
   td {
     padding: 0.25rem 0.4rem;
     line-height: 1.35;
