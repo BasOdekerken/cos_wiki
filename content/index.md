@@ -11,7 +11,7 @@ In deze wiki houden we alles bij wat we gezien hebben, iedereen die we ontmoet h
 - [[Adreg]]: *korte beschrijving*
 - [[Finn]]: *korte beschrijving*
 - [[Fuhtsi]]: *korte beschrijving*
-- [[Kaylorn]]: *korte beschrijving*
+- [[Kaylorn]]: kleine, chaotische kenku warlock, op zoek naar zijn drie broertjes en zusjes
 - [[Rox]]: *korte beschrijving*
 - [[Vix]]: druid van de Circle of Stars, zonder enige herinnering aan waar hij vandaan komt
 

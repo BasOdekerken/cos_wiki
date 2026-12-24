@@ -14,7 +14,7 @@ tags:
 > | **Speler** | Laurens |
 > | **Ras** | Kenku |
 > | **Class** | Warlock / Wizard (1) |
-> | **Subclass** | *Nog in te vullen* |
+> | **Subclass** | The Hexblade |
 > | **Lengte** | Klein |
 >
 > | Status | |
