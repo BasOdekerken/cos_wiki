@@ -24,7 +24,7 @@ tags:
 > | **Locatie** | [[Barovia]] |
 > | **Affiliatie** | De party |
 
-**Vix** is een bleke, zwijgzame druid van de **Circle of Stars** en lid van de party. Hij heeft geen enkele herinnering aan zijn leven voordat hij de anderen ontmoette, en zijn huid is bedekt met fijne lijnen die oplichten wanneer hij magie gebruikt. Samen met de rest van de groep werd hij de mist van [[Barovia]] in getrokken.
+**Vix** is een bleke druid van de **Circle of Stars** en lid van de party. Hij heeft geen enkele herinnering aan zijn leven voordat hij de anderen ontmoette, en zijn huid is bedekt met fijne lijnen die oplichten wanneer hij magie gebruikt. Samen met de rest van de groep werd hij de mist van [[Barovia]] in getrokken.
 ## Uiterlijk
 Vix ziet eruit als een bleke, ietwat ziekelijke half-elf van ongeveer 1,70 m. Het grootste deel van zijn lichaam houdt hij bedekt onder losse kleding, en zijn armen zijn bijna tot aan de vingertoppen in verband gewikkeld.
 
