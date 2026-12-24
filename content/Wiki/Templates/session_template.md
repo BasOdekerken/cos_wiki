@@ -17,5 +17,5 @@ tags:
 
 {{*Korte samenvatting van enkele zinnen.*}}
 
-## Samenvatting
-{{*Uitgebreide samenvatting*}}
+## Notities
+{{*Alle notities van die tijdens de sessie gemaakt zijn*}}
